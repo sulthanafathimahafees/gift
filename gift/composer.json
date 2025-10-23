@@ -1,0 +1,6 @@
+{
+    "name": "giftshop/website",
+    "require": {
+        "razorpay/razorpay": "^2.9"
+    }
+}
